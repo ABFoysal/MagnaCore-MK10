@@ -15,3 +15,13 @@ The primary shunt is Rc || jXm. The ideal transformer feeds R + jX on the second
 Run `python model.py > calculated.txt` with Matplotlib. The phasor solution resolves series drop parallel and perpendicular to terminal voltage. Regulation is 100(E/Vload−1). Compare the LTspice batch measurements from `LTspice.exe -b equivalent.cir` with the last unity-PF reported-loss row in load.csv. Expected real input is output plus 28 W. The linear approximation omits inrush, harmonics and excitation current through primary resistance.
 
 [LTspice results](equivalent.log) · [Calculated values](calculated.txt) · [Load sweep](load.csv)
+
+### Reduce historical test records
+
+Run `python reduce_tests.py` to invert a synthetic pair of records. With independent primary-side data, supply `--oc V A W --sc V A W` using RMS voltage, RMS current and real power for each record. The script uses the historical turns ratio and rejects nonpositive and nonfinite inputs or unity and impossible power factors. The model assumes a nonzero reactive component. A round trip checks the algebra only. It cannot recover the missing historical test conditions.
+
+The tests independently recompute the phasor magnitude for the reported-loss case and check voltage, current and input power against the LTspice log.
+
+## Source checks
+
+Install Python 3.12 or later. Run `python -m unittest discover -v` in this directory. The [GitHub workflow](.github/workflows/checks.yml) runs the same host checks. Hardware verification is separate.

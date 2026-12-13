@@ -1,4 +1,20 @@
 # MagnaCore-MK10
+
+**Single-phase transformer study**
+
+140 VA historical design, winding calculations and equivalent circuit.
+
+![Project output](curves.png)
+
+Calculated and simulated results; historical raw measurements incomplete.
+
+## Project files
+
+[LTspice](equivalent.cir) · [Calculations](model.py) · [Results](load.csv) · [Simulation log](equivalent.log)
+
+<details>
+<summary>Technical notes and reproduction instructions</summary>
+
 Abul Bashar Foysal · Single-phase transformer reconstruction
 
 ![Calculated response](curves.png)
@@ -25,3 +41,5 @@ The tests independently recompute the phasor magnitude for the reported-loss cas
 ## Source checks
 
 Install Python 3.12 or later. Run `python -m unittest discover -v` in this directory. The [GitHub workflow](.github/workflows/checks.yml) runs the same host checks. Hardware verification is separate.
+
+</details>

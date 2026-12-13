@@ -21,7 +21,7 @@ print(f'Window needed {(N*.326+M*2.08)/.35:.1f} mm2')
 print(f'OC primary {V} V, {math.hypot(V/Rc,V/Xm):.4f} A, 3 W')
 print(f'SC primary {I*math.hypot(R,X)*a:.3f} V, {I/a:.4f} A, 25 W (shunt neglected)')
 fig,ax=plt.subplots(1,2,figsize=(11,4.8),layout='constrained')
-with open('load.csv','w',newline='') as f:
+with open('Results/load.csv','w',newline='') as f:
     w=csv.writer(f)
     w.writerow(['scenario','pf_lag','A','V','reg_pct','eff_pct','copper_W'])
     for label,r,color in [('Reported loss scenario',R,'#b44e25'),('Proposed winding',rw,'#007670')]:
@@ -42,7 +42,7 @@ for axis,title in zip(ax,['Terminal voltage (V RMS)','Efficiency (%)']):
     axis.grid(alpha=.2)
 ax[1].legend(fontsize=8)
 fig.suptitle('MagnaCore-MK10   /   Calculated load response at 220 V, 50 Hz')
-fig.savefig('curves.png',dpi=170)
+fig.savefig('Results/curves.png',dpi=170)
 with open('equivalent.cir','w') as f:
     f.write(f"""MagnaCore linear equivalent, assumed 220 Vrms and 50 Hz
 Vline p 0 SINE(0 {V*math.sqrt(2)} 50)

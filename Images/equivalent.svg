@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 326" width="1100" height="326" font-family="Segoe UI,Arial,sans-serif"><rect width="1100" height="326" fill="#f4f8fa"/>
+<text x="38" y="40" font-size="24" fill="#0b6665" text-anchor="start">MagnaCore   /   Linear transformer model at 50 Hz</text>
+<path d="M80 106H451 M80 256H451 M80 106V256 M232 106V256 M392 106V135 M392 227V256 M451 106V135 q32 11 0 23 q32 11 0 23 q32 11 0 23 q32 11 0 23 V256 M500 128V236 M510 128V236 M562 106V135 q-32 11 0 23 q-32 11 0 23 q-32 11 0 23 q-32 11 0 23 V256 M562 106H800 q12 -34 24 0 q12 -34 24 0 q12 -34 24 0 H966V256H562" stroke="#126965" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="80" cy="181" r="28" fill="white" stroke="#126965" stroke-width="3"/>
+<text x="80" y="190" font-size="26" fill="#14354b" text-anchor="middle">~</text>
+<text x="80" y="86" font-size="17" fill="#14354b" text-anchor="middle">220 V RMS</text>
+<rect x="222" y="153" width="20" height="56" rx="4" fill="white" stroke="#126965" stroke-width="2"/>
+<text x="254" y="187" font-size="19" fill="#14354b" text-anchor="start">16.13 kΩ</text>
+<path d="M392 135q-36 11 0 23q-36 11 0 23q-36 11 0 23q-36 11 0 23" stroke="#126965" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="375" y="85" font-size="20" fill="#14354b" text-anchor="middle">11.67 H</text>
+<text x="505" y="291" font-size="20" fill="#14354b" text-anchor="middle">722 : 115</text>
+<rect x="639" y="96" width="90" height="20" rx="4" fill="white" stroke="#126965" stroke-width="2"/>
+<text x="684" y="84" font-size="20" fill="#14354b" text-anchor="middle">1.5625 Ω</text>
+<text x="833" y="68" font-size="20" fill="#14354b" text-anchor="middle">1.273 mH</text>
+<rect x="956" y="152" width="20" height="56" rx="4" fill="white" stroke="#126965" stroke-width="2"/>
+<text x="988" y="186" font-size="19" fill="#14354b" text-anchor="start">7.189 Ω</text>
+<text x="951" y="292" font-size="20" fill="#14354b" text-anchor="middle">Load</text>
+<circle cx="232" cy="106" r="5" fill="#126965"/>
+<circle cx="232" cy="256" r="5" fill="#126965"/>
+<circle cx="392" cy="106" r="5" fill="#126965"/>
+<circle cx="392" cy="256" r="5" fill="#126965"/>
+</svg>
